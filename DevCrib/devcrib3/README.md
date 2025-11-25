@@ -45,18 +45,8 @@ No build process or dependencies required!
 - Safari 12+
 - Edge 79+
 
-## Assets to Add
-
-Place these in `src/assets/images/` and `src/assets/icons/`:
-
-### Images (optional):
-- `app-screenshot.png` - For documentation
-- `logo.png` - App logo (192x192px)
-
-### Icons (optional):
-- `favicon.ico` - Browser favicon
-- `icon-192.png` - PWA icon
-- `icon-512.png` - PWA icon
+## Live Link
+- https://dev3.vercel.app
 
 ## Technical Details
 
