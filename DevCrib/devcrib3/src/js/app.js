@@ -20,7 +20,7 @@ class TodoApp {
 
     // Attach event listeners for user interactions
     attachEventListeners() {
-        // Add task on button click
+        // Add task in butt
         this.addTaskBtn.addEventListener('click', () => this.addTask());
         
         // Add task on Enter key press
